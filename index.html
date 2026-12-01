@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulkit Singh - Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <div class="profile-header">
+      <div id="profile-name">Pulkit Singh</div>
+      <div class="contact-info">
+        <span><i class="fa-regular fa-envelope"></i> pulkit.singh@example.com</span>
+        <span><i class="fa-solid fa-phone"></i> +91 98765 43210</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#about-me" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Project details</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#recommendations" class="nav-link">Recommendations</a>
+    </div>
+  </nav>
+  <section id="about-me" class="container">
+    <div class="about-flex">
+      <img
+        src="me.png"
+        alt="Profile avatar"
+        class="profile-img"
+      />
+      <div class="about-text">
+        <h1>Hi, I'm Pulkit Singh! 👋</h1>
+        <p>
+          I am an aspiring full-stack web developer passionate about crafting clean, responsive,
+          and accessible interfaces using HTML, CSS, and JavaScript. I enjoy turning real-world
+          problems into intuitive digital experiences and continuously learning modern web tools.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section id="skills" class="container">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fa-brands fa-html5 skill-icon html-color"></i>
+        <h3>HTML</h3>
+        <p>2 years experience</p>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-js skill-icon js-color"></i>
+        <h3>JavaScript</h3>
+        <p>1.5 years experience</p>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-css3-alt skill-icon css-color"></i>
+        <h3>CSS</h3>
+        <p>2 years experience</p>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-react skill-icon react-color"></i>
+        <h3>React</h3>
+        <p>1 year experience</p>
+      </div>
+      <div class="skill-card">
+        <i class="fa-brands fa-git-alt skill-icon git-color"></i>
+        <h3>Git &amp; GitHub</h3>
+        <p>1.5 years experience</p>
+      </div>
+    </div>
+  </section>
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+    <div class="projects-list">
+      <div class="project-card">
+        <h3>TaskFlow Kanban Board</h3>
+        <ul>
+          <li>Built a drag-and-drop task board using vanilla JavaScript, CSS Grid, and LocalStorage persistence.</li>
+          <li>Added priority tags, search filtering, and column counters for daily sprint tracking.</li>
+        </ul>
+      </div>
+
+      <hr />
+
+      <div class="project-card">
+        <h3>WeatherPulse Dashboard</h3>
+        <ul>
+          <li>Created a responsive weather app displaying current conditions, humidity, and 5-day forecasts.</li>
+          <li>Implemented dynamic unit switching between Celsius and Fahrenheit with clean error handling.</li>
+        </ul>
+      </div>
+
+      <hr />
+
+      <div class="project-card">
+        <h3>SpendWise Budget Tracker</h3>
+        <ul>
+          <li>Designed an interactive expense and savings tracker with category breakdowns and monthly summaries.</li>
+          <li>Focused on keyboard accessibility, clear visual hierarchy, and mobile-first layout design.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="recommendations" class="container">
+    <h2>Recommendations</h2>
+    <div id="recommendations-list" class="recommendations-grid">
+      <div class="recommendation-card">
+        <p>
+          "Pulkit quickly grasps front-end fundamentals and writes clean, maintainable HTML and CSS.
+          He communicates clearly during code reviews and delivers features reliably."
+        </p>
+        <span class="author">- Ananya Sharma, Senior Frontend Engineer</span>
+      </div>
+      <div class="recommendation-card">
+        <p>
+          "Working with Pulkit on our web project was a great experience. He debugs tricky layout and
+          DOM issues patiently and always looks for ways to improve usability."
+        </p>
+        <span class="author">- Rohan Verma, Full-Stack Developer</span>
+      </div>
+      <div class="recommendation-card">
+        <p>
+          "Pulkit brings strong curiosity and ownership to every task. Whether refining UI details or
+          wiring up interactive JavaScript logic, he is a dependable teammate."
+        </p>
+        <span class="author">- Meera Nair, Product Designer</span>
+      </div>
+    </div>
+    <div class="recommendation-form-box">
+      <h3>Leave a Recommendation</h3>
+      <form id="recommendation-form">
+        <input
+          type="text"
+          id="recommender-name"
+          placeholder="Name (Optional)"
+        />
+        <textarea
+          id="recommendation-text"
+          rows="4"
+          placeholder="Message"
+          required
+        ></textarea>
+        <button type="submit" id="submit-btn">Submit</button>
+      </form>
+    </div>
+  </section>
+  <a href="#navbar" id="home-icon" title="Back to Top" aria-label="Back to Top">
+    <i class="fa-solid fa-house"></i>
+  </a>
+  <div id="popup-overlay" class="popup-overlay hidden" role="dialog" aria-modal="true">
+    <div class="popup-box">
+      <p id="popup-message">Thank you for submitting a recommendation!</p>
+      <button type="button" id="close-popup-btn">Ok</button>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
